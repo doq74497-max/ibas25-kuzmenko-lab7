@@ -1,0 +1,151 @@
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>WEB-технологии в прикладных задачах</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+ </head>
+
+<body>
+
+	<div id="wrapper">
+    
+    <div id="title">
+    <p>WEB-технологии в прикладных задачах</p>
+</div>
+    
+    <div id="content-row">
+    	<div id="left">
+		<div id="reg">
+
+		<form method="POST" id="reg-form">
+			<div align="center">
+				<table border="0" width="90%" id="table1">
+					<tr>
+						<td colspan="2">
+						<p align="center">Регистрация нового пользователя</p></td>
+					</tr>
+					<tr>
+						<td width="55%">Ваш ник</td>
+						<td width="35%"><input type="text" name="T1" size="20" value=""></td>
+					</tr>
+					<tr>
+						<td width="55%">Ваш пароль</td>
+						<td width="35%"><input type="password" name="T2" size="20"></td>
+					</tr>
+					<tr>
+						<td width="55%">Ваш пароль еще раз</td>
+						<td width="35%"><input type="password" name="T3" size="20"></td>
+					</tr>
+					<tr>
+						<td width="55%">Фамилия</td>
+						<td width="35%"><input type="text" name="T4" size="20" value=""></td>
+					</tr>
+					<tr>
+						<td width="55%">Имя</td>
+						<td width="35%"><input type="text" name="T5" size="20" value=""></td>
+					</tr>
+					<tr>
+						<td width="55%">Пол</td>
+						<td width="35%"><select size="1" name="D1">
+						<option value="мужской" >мужской</option>
+						<option value="женский" >женский</option>
+						</select></td>
+					</tr>
+					<tr>
+						<td width="55%">Являетесь ли вы студентом/студенткой?</td>
+						<td width="35%"><input type="radio" value="V1" checked name="R1">да
+						<input type="radio" name="R1" value="V2" >нет</td>
+					</tr>
+					<tr>
+						<td width="55%">Ваш <span lang="en-us">e-mail</span></td>
+						<td width="35%"><input type="text" name="T6" size="20" value=""></td>
+					</tr>
+					<tr>
+						<td width="55%">Получать рассылку с нашего сайта?</td>
+						<td width="35%"><input type="checkbox" name="C1" value="ON" ></td>
+					</tr>
+				</table>
+			</div>
+			<p><input type="submit" value="Подтвердить" name="B1"></p>
+		</form>
+
+		</div>
+
+		<div id="info">
+		<img src="PHP.png" align="left" alt="PHP">
+		<p>
+		PHP (англ. PHP: Hypertext Preprocessor — «препроцессор гипертекста»;
+		первоначально Personal Home Page Tools — «Инструменты для создания
+		персональных веб-страниц») — скриптовый язык программирования общего
+		назначения, интенсивно применяемый для разработки веб-приложений. В
+		настоящее время поддерживается подавляющим большинством хостинг-провайдеров и
+		является одним из лидеров среди языков программирования, применяющихся
+		для создания динамических веб-сайтов.</p>
+		</div>
+	</div>
+        <div id="right">
+
+    <div id="info">
+    <img src="CSS.png" align="left" alt="CSS">
+    <p>CSS используется создателями веб-страниц для задания цветов, шрифтов,
+    расположения отдельных блоков и других аспектов представления внешнего вида
+    этих веб-страниц. Основной целью разработки CSS являлось разделение описания
+    логической структуры веб-страницы (которое производится с помощью HTML или
+    других языков разметки) от описания внешнего вида этой веб-страницы (которое
+    теперь производится с помощью формального языка CSS). Такое разделение может
+    увеличить доступность документа, предоставить большую гибкость и возможность
+    управления его представлением, а также уменьшить сложность и повторяемость в
+    структурном содержимом.</p>
+    </div>
+
+    <div id="reg">
+    
+    <form method="POST" id="calc-form">
+		<div align="center">
+		<table border="0" width="90%" id="table2">
+			<tr>
+				<td colspan="3">
+		<p align="center">Расчет выражений</p></td>
+			</tr>
+			<tr>
+				<td width="26%"><span lang="ru">Первое число</span></td>
+				<td width="29%"><input type="text" name="T7" size="20" value=""></td>
+				<td width="41%">Тип расчета</td>
+			</tr>
+			<tr>
+				<td width="26%"><span lang="ru">Второе число</span></td>
+				<td width="29%"><input type="text" name="T8" size="20" value=""></td>
+				<td width="41%"><select size="1" name="D2">
+				<option value="сумма" selected>сумма</option>
+				<option value="среднее" >среднее</option>
+				<option value="максимальное" >максимальное</option>
+				<option value="минимальное" >минимальное</option>
+				</select></td>
+			</tr>
+			<tr>
+				<td width="26%"><span lang="ru">Ответ</span></td>
+				<td width="29%"><input type="text" name="T9" size="20" value="" readonly></td>
+				<td width="41%">&nbsp;</td>
+			</tr>
+			<tr>
+				<td colspan="3">
+				<p align="center">
+				<input type="submit" value="Рассчитать" name="B3"></p></td>
+			</tr>
+		</table>
+		</div>
+	</form>
+  </div>
+    </div>
+    </div>
+
+    <div id="footer">
+    <p>Работу выполнили студенты группы ИБАС-25: Кузьменко Егор Сергеевич</p>
+</div>
+
+    </div>
+  <script src="pages.js"></script>
+</body>
+
+</html>
